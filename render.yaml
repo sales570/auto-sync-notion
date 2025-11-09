@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: auto-sync-notion
+    env: python
+    plan: free
+    buildCommand: pip install requests ics python-dateutil
+    startCommand: python ical_to_notion_sync_v3.py
